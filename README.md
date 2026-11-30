@@ -1,4 +1,4 @@
-# flutter_application_12
+# Simple_Ecommerce_App
 
 Sneaker Product Showcase is a Flutter app designed to present sneaker products with a polished, modern catalog experience. It focuses on showcasing product visuals, details, and presentation using a clean architecture structure and responsive UI techniques.
 
